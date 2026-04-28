@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+.DS_Store
+corpus/
+chapters/
+dataset_final/
+raw_data/
+*.wav
+*.mp3
+*.pdf
+aeneas-*/
